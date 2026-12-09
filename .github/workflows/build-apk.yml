@@ -22,7 +22,7 @@ jobs:
       - name: Set up Android SDK
         uses: android-actions/setup-android@v3
 
-      - name: Create WebView Android Project with Logo Icon
+      - name: Create WebView Android Project
         run: |
           mkdir -p app/src/main/java/com/tunmindonation/app
           mkdir -p app/src/main/res/layout
@@ -33,7 +33,6 @@ jobs:
           mkdir -p app/src/main/res/mipmap-xxhdpi
           mkdir -p app/src/main/res/mipmap-xxxhdpi
 
-          # Copy repository logo to mipmap icon folders if present
           if [ -f "IMG_20261209_203534.jpg" ]; then
             for dir in app/src/main/res/mipmap-*; do
               cp IMG_20261209_203534.jpg "$dir/ic_launcher.jpg"
@@ -174,7 +173,6 @@ jobs:
           </manifest>
           EOF
 
-          # Ensure Gradle wrapper exists
           gradle wrapper --gradle-version 8.2
 
       - name: Build Debug APK
