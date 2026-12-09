@@ -43,6 +43,7 @@ jobs:
           mkdir -p app/src/main/java/com/tunmindonation/app
           mkdir -p app/src/main/res/layout
           mkdir -p app/src/main/res/values
+          mkdir -p app/src/main/res/drawable
           mkdir -p app/src/main/res/mipmap-mdpi
           mkdir -p app/src/main/res/mipmap-hdpi
           mkdir -p app/src/main/res/mipmap-xhdpi
@@ -50,6 +51,7 @@ jobs:
           mkdir -p app/src/main/res/mipmap-xxxhdpi
 
           if [ -f "IMG_20261209_203534.jpg" ]; then
+            cp IMG_20261209_203534.jpg app/src/main/res/drawable/logo_img.jpg
             for dir in app/src/main/res/mipmap-*; do
               cp IMG_20261209_203534.jpg "$dir/ic_launcher.jpg"
               cp IMG_20261209_203534.jpg "$dir/ic_launcher_round.jpg"
@@ -128,6 +130,12 @@ jobs:
           </resources>
           EOF
 
+          cat << 'EOF' > app/src/main/res/values/themes.xml
+          <resources>
+              <style name="Theme.TunMinDonation" parent="Theme.AppCompat.Light.NoActionBar" />
+          </resources>
+          EOF
+
           cat << 'EOF' > app/src/main/res/layout/activity_main.xml
           <?xml version="1.0" encoding="utf-8"?>
           <WebView xmlns:android="http://schemas.android.com/apk/res/android"
@@ -140,6 +148,7 @@ jobs:
           package com.tunmindonation.app;
 
           import android.os.Bundle;
+          import android.webkit.WebChromeClient;
           import android.webkit.WebSettings;
           import android.webkit.WebView;
           import android.webkit.WebViewClient;
@@ -154,11 +163,15 @@ jobs:
                   setContentView(R.layout.activity_main);
 
                   webView = findViewById(R.id.webview);
-                  WebSettings webSettings = webView.getSettings();
-                  webSettings.setJavaScriptEnabled(true);
-                  webSettings.setDomStorageEnabled(true);
-                  webView.setWebViewClient(new WebViewClient());
-                  webView.loadUrl("https://tunmindonation.github.io/tunmindonation/");
+                  if (webView != null) {
+                      WebSettings webSettings = webView.getSettings();
+                      webSettings.setJavaScriptEnabled(true);
+                      webSettings.setDomStorageEnabled(true);
+                      webSettings.setMixedContentMode(WebSettings.MIXED_CONTENT_ALWAYS_ALLOW);
+                      webView.setWebViewClient(new WebViewClient());
+                      webView.setWebChromeClient(new WebChromeClient());
+                      webView.loadUrl("https://tunmindonation.github.io/tunmindonation/");
+                  }
               }
 
               @Override
@@ -177,11 +190,13 @@ jobs:
           <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
               <uses-permission android:name="android.permission.INTERNET" />
+              <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
 
               <application
                   android:icon="@mipmap/ic_launcher"
                   android:roundIcon="@mipmap/ic_launcher_round"
                   android:label="@string/app_name"
+                  android:theme="@style/Theme.TunMinDonation"
                   android:usesCleartextTraffic="true">
                   <activity
                       android:name=".MainActivity"
