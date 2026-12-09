@@ -22,11 +22,24 @@ jobs:
       - name: Set up Android SDK
         uses: android-actions/setup-android@v3
 
-      - name: Create WebView Android Project
+      - name: Create WebView Android Project with Logo Icon
         run: |
           mkdir -p app/src/main/java/com/tunmindonation/app
           mkdir -p app/src/main/res/layout
           mkdir -p app/src/main/res/values
+          mkdir -p app/src/main/res/mipmap-mdpi
+          mkdir -p app/src/main/res/mipmap-hdpi
+          mkdir -p app/src/main/res/mipmap-xhdpi
+          mkdir -p app/src/main/res/mipmap-xxhdpi
+          mkdir -p app/src/main/res/mipmap-xxxhdpi
+
+          # Copy repository logo to mipmap icon folders if present
+          if [ -f "IMG_20261209_203534.jpg" ]; then
+            for dir in app/src/main/res/mipmap-*; do
+              cp IMG_20261209_203534.jpg "$dir/ic_launcher.jpg"
+              cp IMG_20261209_203534.jpg "$dir/ic_launcher_round.jpg"
+            done
+          fi
 
           cat << 'EOF' > settings.gradle
           rootProject.name = "TunMinDonation"
@@ -145,6 +158,8 @@ jobs:
               <uses-permission android:name="android.permission.INTERNET" />
 
               <application
+                  android:icon="@mipmap/ic_launcher"
+                  android:roundIcon="@mipmap/ic_launcher_round"
                   android:label="@string/app_name"
                   android:usesCleartextTraffic="true">
                   <activity
