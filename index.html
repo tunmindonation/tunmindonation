@@ -48,8 +48,14 @@
       animation: slideUp 0.25s ease-out forwards;
     }
     @keyframes slideUp {
-      from { opacity: 0; transform: translateY(16px); }
-      to { opacity: 1; transform: translateY(0); }
+      from {
+        opacity: 0;
+        transform: translateY(16px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
     }
   </style>
 </head>
@@ -68,7 +74,11 @@
         <!-- Brand (1:1 Square Logo) -->
         <a href="#" class="flex items-center gap-2.5 sm:gap-3 group min-w-0">
           <div class="w-11 h-11 aspect-square rounded-xl bg-white p-0.5 shadow-md border border-amber-400/50 overflow-hidden shrink-0 group-hover:scale-105 transition">
-            <img src="./IMG_20261209_203534.jpg" alt="Tun Min Donation Logo" class="w-full h-full aspect-square object-cover rounded-lg" />
+            <img
+              src="./IMG_20261209_203534.jpg"
+              alt="Tun Min Donation Logo"
+              class="w-full h-full aspect-square object-cover rounded-lg"
+            />
           </div>
           <div class="min-w-0">
             <span class="block text-sm sm:text-lg font-bold tracking-tight text-emerald-950 leading-tight truncate">
@@ -113,23 +123,26 @@
   </header>
 
   <!-- Hero Section -->
-  <section id="hero" class="relative overflow-hidden bg-gradient-to-br from-emerald-950 via-emerald-900 to-teal-900 text-white">
+  <section class="relative overflow-hidden bg-gradient-to-br from-emerald-950 via-emerald-900 to-teal-900 text-white">
     <div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(#fbbf24 1px, transparent 1px); background-size: 24px 24px;"></div>
-    <div class="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-20">
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+    <div class="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
         <!-- Left Text -->
         <div class="lg:col-span-7">
-          <div class="inline-flex items-center gap-2 rounded-full bg-emerald-800/80 border border-emerald-600/40 px-3.5 py-1.5 text-xs text-amber-300 mb-5">
+          <div class="inline-flex items-center gap-2 rounded-full bg-emerald-800/80 border border-emerald-600/40 px-3.5 py-1.5 text-xs text-amber-300 mb-6">
             <span class="h-2 w-2 rounded-full bg-amber-400 animate-pulse"></span>
             <span>လိုအပ်နေသူများထံ တိုက်ရိုက်ကူညီပံ့ပိုးလျက်ရှိပါသည်</span>
           </div>
+
           <h1 class="text-3xl sm:text-5xl font-bold leading-tight tracking-tight">
             အတူတကွ လက်တွဲ <span class="text-amber-400">ကူညီဖေးမကြပါစို့</span>
           </h1>
-          <p class="mt-4 text-base sm:text-lg text-emerald-100/90 leading-relaxed max-w-2xl">
+
+          <p class="mt-5 text-base sm:text-lg text-emerald-100/90 leading-relaxed max-w-2xl">
             Tun Min Donation မှတစ်ဆင့် စေတနာရှင်များ၏ လှူဒါန်းငွေများကို စားနပ်ရိက္ခာ၊ ဆေးဝါးနှင့် အရေးပေါ် အကူအညီ အမှန်တကယ် လိုအပ်နေသော မိသားစုများထံ ပွင့်လင်းမြင်သာစွာ ပို့ဆောင်ပေးလျက်ရှိပါသည်။
           </p>
-          <div class="mt-7 flex flex-wrap items-center gap-3.5">
+
+          <div class="mt-8 flex flex-wrap items-center gap-3.5">
             <a href="#donate" class="inline-flex items-center gap-2 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold px-6 py-3.5 text-sm sm:text-base shadow-lg shadow-amber-500/20 transition">
               <span>အလှူငွေ ထည့်ဝင်ရန်</span>
               <i data-lucide="arrow-down" class="w-4 h-4"></i>
@@ -138,31 +151,114 @@
               <i data-lucide="play-circle" class="w-4 h-4 text-amber-300"></i>
               <span>FB Video များ ကြည့်ရန်</span>
             </a>
+            <a href="#contact" class="inline-flex items-center gap-2 rounded-xl bg-white/10 hover:bg-white/15 border border-white/20 text-white font-medium px-5 py-3.5 text-sm sm:text-base transition">
+              <i data-lucide="phone-call" class="w-4 h-4 text-amber-300"></i>
+              <span>ဆက်သွယ်မေးမြန်းရန်</span>
+            </a>
+          </div>
+
+          <!-- Quick Stats -->
+          <div class="mt-10 grid grid-cols-3 gap-4 sm:gap-8 border-t border-emerald-700/60 pt-7 max-w-xl">
+            <div>
+              <div class="text-xl sm:text-2xl font-bold text-amber-400">၁၀၀%</div>
+              <div class="text-xs sm:text-sm text-emerald-200/80 mt-0.5">အလှူငွေ တိုက်ရိုက်ပံ့ပိုးမှု</div>
+            </div>
+            <div>
+              <div class="text-xl sm:text-2xl font-bold text-amber-400">KBZ / Wave</div>
+              <div class="text-xs sm:text-sm text-emerald-200/80 mt-0.5">လွယ်ကူစွာ လှူဒါန်းနိုင်မှု</div>
+            </div>
+            <div>
+              <div class="text-xl sm:text-2xl font-bold text-amber-400">ပွင့်လင်းမှု</div>
+              <div class="text-xs sm:text-sm text-emerald-200/80 mt-0.5">မှတ်တမ်းပြန်လည်မျှဝေမှု</div>
+            </div>
           </div>
         </div>
 
-        <!-- Right Featured Facebook Video Card -->
-        <div class="lg:col-span-5">
-          <div class="rounded-2xl bg-white/10 backdrop-blur-md border border-white/15 p-4 shadow-2xl">
-            <div class="flex items-center justify-between mb-3">
-              <span class="inline-flex items-center gap-1.5 text-xs font-semibold text-amber-300">
-                <i data-lucide="play-circle" class="w-4 h-4"></i>
-                <span>လှူဒါန်းမှု Video ၁</span>
-              </span>
-              <span class="text-[11px] text-emerald-200/80">Facebook Reel</span>
-            </div>
+        <!-- Right Logo Showcase (1:1 Square) -->
+        <div class="lg:col-span-5 flex justify-center">
+          <div class="relative rounded-3xl bg-white p-3 sm:p-4 shadow-2xl border-4 border-amber-400/80 w-72 h-72 aspect-square overflow-hidden flex items-center justify-center">
+            <img
+              src="./IMG_20261209_203534.jpg"
+              alt="Tun Min Donation Official Logo"
+              class="w-full h-full aspect-square rounded-2xl object-cover"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-            <div class="relative aspect-video w-full overflow-hidden rounded-xl bg-emerald-950/90 border border-white/10 flex flex-col items-center justify-center p-4 text-center">
-              <img src="./IMG_20261209_203534.jpg" alt="Video 1 Thumbnail" class="w-14 h-14 rounded-xl object-cover border border-amber-400/50 mb-2.5 shadow-md" />
-              <p class="text-xs sm:text-sm font-semibold text-white">Facebook Reel Video ကို ကြည့်ရှုရန်</p>
+  <!-- FB Videos Section -->
+  <section id="videos" class="py-16 sm:py-20 bg-white border-b border-slate-100">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs font-bold uppercase tracking-wider text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full">
+          လှူဒါန်းမှု မှတ်တမ်း Video များ
+        </span>
+        <h2 class="mt-3 text-2xl sm:text-3xl font-bold text-slate-900">
+          Facebook Video များ
+        </h2>
+        <p class="mt-3 text-sm sm:text-base text-slate-600">
+          အောက်ပါ Facebook Video Link များကို နှိပ်၍ တိုက်ရိုက် ကြည့်ရှုနိုင်ပါသည်။
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- FB Video 1 (Reel) -->
+        <div class="rounded-2xl bg-slate-50 border border-slate-200/80 p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="text-base font-bold text-slate-900">FB Video ၁ (Reel)</span>
+              <span class="rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 px-2.5 py-0.5 text-xs font-semibold">
+                Facebook Reel
+              </span>
+            </div>
+            <div class="rounded-xl bg-emerald-950 text-white p-5 flex flex-col items-center justify-center text-center">
+              <img
+                src="./IMG_20261209_203534.jpg"
+                alt="FB Video 1 Thumbnail"
+                class="w-14 h-14 rounded-xl object-cover border border-amber-400/60 mb-3 shadow"
+              />
+              <p class="text-sm font-semibold text-white">လှူဒါန်းမှု မှတ်တမ်း Video ၁</p>
+              <p class="text-xs text-emerald-200/80 mt-1 break-all">https://www.facebook.com/share/r/1JTE2TrF5b/</p>
               <a
                 href="https://www.facebook.com/share/r/1JTE2TrF5b/"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="mt-3 inline-flex items-center gap-1.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold px-4 py-2 text-xs sm:text-sm shadow transition"
+                class="mt-4 inline-flex items-center gap-1.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold px-4 py-2.5 text-xs sm:text-sm transition"
               >
                 <i data-lucide="external-link" class="w-4 h-4"></i>
-                <span>Facebook တွင် ဖွင့်ကြည့်ရန်</span>
+                <span>Facebook တွင် ကြည့်ရန်</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- FB Video 2 -->
+        <div class="rounded-2xl bg-slate-50 border border-slate-200/80 p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="text-base font-bold text-slate-900">FB Video ၂</span>
+              <span class="rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 px-2.5 py-0.5 text-xs font-semibold">
+                Facebook Video
+              </span>
+            </div>
+            <div class="rounded-xl bg-emerald-950 text-white p-5 flex flex-col items-center justify-center text-center">
+              <img
+                src="./IMG_20261209_203534.jpg"
+                alt="FB Video 2 Thumbnail"
+                class="w-14 h-14 rounded-xl object-cover border border-amber-400/60 mb-3 shadow"
+              />
+              <p class="text-sm font-semibold text-white">လှူဒါန်းမှု မှတ်တမ်း Video ၂</p>
+              <p class="text-xs text-emerald-200/80 mt-1 break-all">https://www.facebook.com/share/v/1F7TKNtVQr/</p>
+              <a
+                href="https://www.facebook.com/share/v/1F7TKNtVQr/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="mt-4 inline-flex items-center gap-1.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold px-4 py-2.5 text-xs sm:text-sm transition"
+              >
+                <i data-lucide="external-link" class="w-4 h-4"></i>
+                <span>Facebook တွင် ကြည့်ရန်</span>
               </a>
             </div>
           </div>
@@ -171,111 +267,342 @@
     </div>
   </section>
 
-  <!-- Facebook Videos Section -->
-  <section id="videos" class="py-10 sm:py-14 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="bg-white rounded-2xl border border-slate-200/80 p-6 sm:p-10 shadow-sm">
-      <div class="mb-6">
-        <h2 class="text-2xl font-bold text-emerald-950">Facebook Video များ</h2>
-        <p class="mt-1 text-sm text-slate-600">
-          အောက်ပါ Video များကို နှိပ်၍ Facebook တွင် တိုက်ရိုက် ကြည့်ရှုနိုင်ပါသည်။
+  <!-- Mission Section -->
+  <section id="mission" class="py-16 sm:py-20 bg-white border-b border-slate-100">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs font-bold uppercase tracking-wider text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full">
+          ကျွန်ုပ်တို့၏ ရည်ရွယ်ချက်
+        </span>
+        <h2 class="mt-3 text-2xl sm:text-3xl font-bold text-slate-900">
+          စေတနာတစ်စက်မှ မျှော်လင့်ချက်အလင်းသစ်ဆီသို့
+        </h2>
+        <p class="mt-3 text-sm sm:text-base text-slate-600 leading-relaxed">
+          သေးငယ်သော အလှူငွေတစ်ခုစီတိုင်းသည် အခက်အခဲကြုံတွေ့နေရသော မိသားစုများအတွက် ကြီးမားသော အားအင်တစ်ခု ဖြစ်စေပါသည်။
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="rounded-2xl bg-slate-50 border border-slate-200/70 p-6 hover:border-emerald-300 transition">
+          <div class="h-11 w-11 rounded-xl bg-emerald-100 text-emerald-800 flex items-center justify-center mb-4">
+            <i data-lucide="utensils" class="w-5 h-5"></i>
+          </div>
+          <h3 class="text-lg font-bold text-slate-900">စားနပ်ရိက္ခာ ပံ့ပိုးမှု</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+            ဆန်၊ ဆီ၊ ပဲနှင့် အခြေခံစားသောက်ကုန် လိုအပ်နေသော အိမ်ထောင်စုများထံ အချိန်နှင့်တစ်ပြေးညီ ထောက်ပံ့ပေးပါသည်။
+          </p>
+        </div>
+
+        <div class="rounded-2xl bg-slate-50 border border-slate-200/70 p-6 hover:border-emerald-300 transition">
+          <div class="h-11 w-11 rounded-xl bg-amber-100 text-amber-800 flex items-center justify-center mb-4">
+            <i data-lucide="pill" class="w-5 h-5"></i>
+          </div>
+          <h3 class="text-lg font-bold text-slate-900">ကျန်းမာရေးနှင့် ဆေးဝါး</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+            နာမကျန်းဖြစ်နေသူများနှင့် အရေးပေါ်ဆေးကုသမှု လိုအပ်နေသူများအတွက် ဆေးဝါးနှင့် ကုသမှုအထောက်အပံ့များ ပေးအပ်ပါသည်။
+          </p>
+        </div>
+
+        <div class="rounded-2xl bg-slate-50 border border-slate-200/70 p-6 hover:border-emerald-300 transition">
+          <div class="h-11 w-11 rounded-xl bg-teal-100 text-teal-800 flex items-center justify-center mb-4">
+            <i data-lucide="shield-check" class="w-5 h-5"></i>
+          </div>
+          <h3 class="text-lg font-bold text-slate-900">အရေးပေါ် ကယ်ဆယ်ရေး</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+            သဘာဝဘေးအန္တရာယ် သို့မဟုတ် အရေးပေါ်အခြေအနေများတွင် ထိခိုက်ခံစားရသူများအတွက် လိုအပ်သော အကူအညီများ စီစဉ်ပေးပါသည်။
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Donation Accounts Section -->
+  <section id="donate" class="py-16 sm:py-20 bg-slate-50">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs font-bold uppercase tracking-wider text-amber-700 bg-amber-100 px-3 py-1 rounded-full">
+          တိုက်ရိုက် လှူဒါန်းရန်
+        </span>
+        <h2 class="mt-3 text-2xl sm:text-3xl font-bold text-slate-900">
+          လှူဒါန်းမှု အကောင့်နံပါတ်များ
+        </h2>
+        <p class="mt-3 text-sm sm:text-base text-slate-600">
+          အောက်ပါ Pay အကောင့်များမှတစ်ဆင့် မိမိစေတနာအလျောက် လွယ်ကူစွာ လှူဒါန်းနိုင်ပါသည်။ နံပါတ်များကို တစ်ချက်နှိပ်ပြီး Copy ကူးယူနိုင်ပါသည်။
         </p>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-        <!-- FB Video Card 1 -->
-        <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4">
-          <div class="flex items-center justify-between mb-3">
-            <span class="text-sm font-bold text-emerald-950">FB Video ၁ (Reel)</span>
-            <span class="text-xs text-slate-500">Facebook</span>
+        <!-- KBZPay Card -->
+        <div class="rounded-2xl bg-white border border-slate-200 shadow-sm p-6 sm:p-7 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-3 mb-5">
+              <div class="flex items-center gap-3">
+                <div class="h-12 w-12 rounded-xl bg-sky-600 text-white font-extrabold text-sm flex items-center justify-center shadow">
+                  KPay
+                </div>
+                <div>
+                  <h3 class="text-lg font-bold text-slate-900">KBZPay</h3>
+                  <p class="text-xs text-slate-500">အကောင့်ပိုင်ရှင် : <span class="font-semibold text-slate-700">Tun min</span></p>
+                </div>
+              </div>
+              <span class="rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 px-2.5 py-1 text-xs font-semibold">
+                Active
+              </span>
+            </div>
+
+            <div class="rounded-xl bg-slate-50 border border-slate-200/80 p-4 flex items-center justify-between gap-3">
+              <div>
+                <div class="text-[11px] uppercase tracking-wide text-slate-400 font-semibold">Phone / Pay Number</div>
+                <div id="kpay-number" class="text-lg sm:text-xl font-bold text-slate-900 tracking-wide mt-0.5">09421066527</div>
+              </div>
+              <button type="button" onclick="copyText('09421066527', 'KBZPay နံပါတ် (09421066527) ကူးယူပြီးပါပြီ')" class="inline-flex items-center gap-1.5 rounded-lg bg-emerald-800 hover:bg-emerald-900 text-white text-xs font-semibold px-3.5 py-2.5 transition active:scale-95 shrink-0">
+                <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+                <span>Copy</span>
+              </button>
+            </div>
           </div>
-          <div class="relative aspect-video w-full overflow-hidden rounded-xl bg-emerald-950 flex flex-col items-center justify-center p-4 text-center text-white">
-            <img src="./IMG_20261209_203534.jpg" alt="FB Video 1" class="w-12 h-12 rounded-xl object-cover border border-amber-400/50 mb-2" />
-            <span class="text-xs text-emerald-100">လှူဒါန်းမှု မှတ်တမ်း Video ၁</span>
-            <a
-              href="https://www.facebook.com/share/r/1JTE2TrF5b/"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="mt-3 inline-flex items-center gap-1.5 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold px-3.5 py-2 text-xs transition"
-            >
-              <i data-lucide="play" class="w-3.5 h-3.5 fill-slate-950"></i>
-              <span>Video ဖွင့်ရန်</span>
-            </a>
-          </div>
+
+          <p class="mt-4 text-xs text-slate-500">
+            * လှူဒါန်းပြီးပါက Screenshot သို့မဟုတ် လွှဲပြောင်းအထောက်အထားကို Viber / Telegram / WhatsApp သို့မဟုတ် Email မှတစ်ဆင့် အကြောင်းကြားပေးနိုင်ပါသည်။
+          </p>
         </div>
 
-        <!-- FB Video Card 2 -->
-        <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4">
-          <div class="flex items-center justify-between mb-3">
-            <span class="text-sm font-bold text-emerald-950">FB Video ၂</span>
-            <span class="text-xs text-slate-500">Facebook</span>
+        <!-- WavePay Card -->
+        <div class="rounded-2xl bg-white border border-slate-200 shadow-sm p-6 sm:p-7 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-3 mb-5">
+              <div class="flex items-center gap-3">
+                <div class="h-12 w-12 rounded-xl bg-amber-400 text-slate-950 font-extrabold text-xs flex items-center justify-center shadow">
+                  Wave
+                </div>
+                <div>
+                  <h3 class="text-lg font-bold text-slate-900">Wave Pay</h3>
+                  <p class="text-xs text-slate-500">အကောင့်ပိုင်ရှင် : <span class="font-semibold text-slate-700">Tun min</span></p>
+                </div>
+              </div>
+              <span class="rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 px-2.5 py-1 text-xs font-semibold">
+                Active
+              </span>
+            </div>
+
+            <div class="rounded-xl bg-slate-50 border border-slate-200/80 p-4 flex items-center justify-between gap-3">
+              <div>
+                <div class="text-[11px] uppercase tracking-wide text-slate-400 font-semibold">Phone / Wave Number</div>
+                <div id="wave-number" class="text-lg sm:text-xl font-bold text-slate-900 tracking-wide mt-0.5">09692782524</div>
+              </div>
+              <button type="button" onclick="copyText('09692782524', 'Wave Pay နံပါတ် (09692782524) ကူးယူပြီးပါပြီ')" class="inline-flex items-center gap-1.5 rounded-lg bg-emerald-800 hover:bg-emerald-900 text-white text-xs font-semibold px-3.5 py-2.5 transition active:scale-95 shrink-0">
+                <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+                <span>Copy</span>
+              </button>
+            </div>
           </div>
-          <div class="relative aspect-video w-full overflow-hidden rounded-xl bg-emerald-950 flex flex-col items-center justify-center p-4 text-center text-white">
-            <img src="./IMG_20261209_203534.jpg" alt="FB Video 2" class="w-12 h-12 rounded-xl object-cover border border-amber-400/50 mb-2" />
-            <span class="text-xs text-emerald-100">လှူဒါန်းမှု မှတ်တမ်း Video ၂</span>
-            <a
-              href="https://www.facebook.com/share/v/1F7TKNtVQr/"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="mt-3 inline-flex items-center gap-1.5 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold px-3.5 py-2 text-xs transition"
-            >
-              <i data-lucide="play" class="w-3.5 h-3.5 fill-slate-950"></i>
-              <span>Video ဖွင့်ရန်</span>
-            </a>
+
+          <p class="mt-4 text-xs text-slate-500">
+            * Wave Pay အကောင့်အမည်မှာ <strong class="text-slate-700">Tun min</strong> ဖြစ်ကြောင်း လွှဲပြောင်းခြင်းမပြုမီ ထပ်မံစစ်ဆေးပေးပါ။
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Transparency Section -->
+  <section id="transparency" class="py-16 sm:py-20 bg-white border-t border-slate-100">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="rounded-3xl bg-emerald-950 text-white p-8 sm:p-12 shadow-lg">
+        <div class="max-w-2xl">
+          <span class="inline-block text-xs font-semibold text-amber-300 bg-emerald-900/90 border border-emerald-700/50 px-3 py-1 rounded-full">
+            ပွင့်လင်းမြင်သာမှု ကတိကဝတ်
+          </span>
+          <h2 class="mt-4 text-2xl sm:text-3xl font-bold">
+            စေတနာရှင်များ၏ ယုံကြည်မှုကို အလေးထားပါသည်
+          </h2>
+          <p class="mt-3 text-sm sm:text-base text-emerald-100/85 leading-relaxed">
+            လှူဒါန်းငွေများ အသုံးပြုမှုနှင့် ထောက်ပံ့ပေးပို့မှု အခြေအနေများကို စနစ်တကျ မှတ်တမ်းတင်ထားပြီး လိုအပ်သည့် အသေးစိတ်အချက်အလက်များကို ဖုန်း သို့မဟုတ် အီးမေးလ်မှတစ်ဆင့် တိုက်ရိုက်ဆက်သွယ် မေးမြန်းနိုင်ပါသည်။
+          </p>
+
+          <div class="mt-6 flex flex-wrap gap-4 text-xs sm:text-sm text-emerald-200">
+            <div class="flex items-center gap-2">
+              <i data-lucide="check" class="w-4 h-4 text-amber-400"></i>
+              <span>လှူဒါန်းမှု မှတ်တမ်းထိန်းသိမ်းခြင်း</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <i data-lucide="check" class="w-4 h-4 text-amber-400"></i>
+              <span>တိုက်ရိုက် အကူအညီပေးပို့ခြင်း</span>
+            </div>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Mission Section -->
-  <section id="mission" class="py-8 sm:py-12 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="bg-white rounded-2xl border border-slate-200/80 p-6 sm:p-10 shadow-sm">
-      <h2 class="text-2xl font-bold text-emerald-950">ကျွန်ုပ်တို့၏ ရည်ရွယ်ချက်</h2>
-      <p class="mt-3 text-slate-600 leading-relaxed">
-        စေတနာရှင်များ၏ ပါဝင်လှူဒါန်းမှုတိုင်းကို လိုအပ်ချက်အမှန်ရှိသော နေရာများသို့ အချိန်နှင့်တစ်ပြေးညီ ထိရောက်စွာ ရောက်ရှိစေရန် ကြိုးပမ်းဆောင်ရွက်လျက်ရှိပါသည်။
-      </p>
-    </div>
-  </section>
-
-  <!-- Donate Section -->
-  <section id="donate" class="py-8 sm:py-12 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="bg-white rounded-2xl border border-slate-200/80 p-6 sm:p-10 shadow-sm">
-      <h2 class="text-2xl font-bold text-emerald-950">လှူဒါန်းမှုကဏ္ဍများ</h2>
-      <p class="mt-2 text-slate-600">
-        စားနပ်ရိက္ခာ၊ ဆေးဝါးနှင့် အရေးပေါ် ထောက်ပံ့ရေးကဏ္ဍများအတွက် လှူဒါန်းနိုင်ပါသည်။
-      </p>
-    </div>
-  </section>
-
-  <!-- Transparency Section -->
-  <section id="transparency" class="py-8 sm:py-12 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="bg-white rounded-2xl border border-slate-200/80 p-6 sm:p-10 shadow-sm">
-      <h2 class="text-2xl font-bold text-emerald-950">ပွင့်လင်းမြင်သာမှု</h2>
-      <p class="mt-2 text-slate-600">
-        လှူဒါန်းမှု မှတ်တမ်းများနှင့် ထောက်ပံ့ရေး အခြေအနေများကို ရှင်းလင်းစွာ စီမံဆောင်ရွက်ပါသည်။
-      </p>
-    </div>
-  </section>
-
   <!-- Contact Section -->
-  <section id="contact" class="py-8 sm:py-14 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="bg-white rounded-2xl border border-slate-200/80 p-6 sm:p-10 shadow-sm">
-      <h2 class="text-2xl font-bold text-emerald-950">ဆက်သွယ်ရန်</h2>
-      <p class="mt-2 text-slate-600">
-        လှူဒါန်းမှုနှင့် ပတ်သက်၍ သိလိုသည်များကို ဆက်သွယ်မေးမြန်းနိုင်ပါသည်။
-      </p>
+  <section id="contact" class="py-16 sm:py-20 bg-slate-50 border-t border-slate-200/70">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto">
+        <span class="text-xs font-bold uppercase tracking-wider text-emerald-800 bg-emerald-100 px-3 py-1 rounded-full">
+          ဆက်သွယ်ရန်
+        </span>
+        <h2 class="mt-3 text-2xl sm:text-3xl font-bold text-slate-900">
+          ဆက်သွယ်မေးမြန်းရန် အချက်အလက်
+        </h2>
+        <p class="mt-2 text-sm sm:text-base text-slate-600">
+          လှူဒါန်းမှုဆိုင်ရာ ကိစ္စရပ်များနှင့် အထောက်အထား ပေးပို့လိုပါက အောက်ပါ ဖုန်းနံပါတ် (Phone, Viber, WhatsApp, Telegram) သို့မဟုတ် Email မှတစ်ဆင့် ဆက်သွယ်နိုင်ပါသည်။
+        </p>
+      </div>
+
+      <div class="mt-10 grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <!-- Phone / Viber / WhatsApp / Telegram Card -->
+        <div class="rounded-2xl bg-white border border-slate-200 p-6 sm:p-7 shadow-sm flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-3">
+              <div class="flex items-center gap-3.5">
+                <div class="h-12 w-12 rounded-xl bg-emerald-50 text-emerald-800 flex items-center justify-center shrink-0">
+                  <i data-lucide="phone-call" class="w-6 h-6"></i>
+                </div>
+                <div>
+                  <div class="text-xs text-slate-400 font-semibold">Phone / Viber / WhatsApp / Telegram</div>
+                  <a href="tel:09421066527" class="text-lg sm:text-xl font-bold text-slate-900 hover:text-emerald-700 tracking-wide">
+                    09421066527
+                  </a>
+                </div>
+              </div>
+
+              <button type="button" onclick="copyText('09421066527', 'ဖုန်းနံပါတ် (09421066527) ကူးယူပြီးပါပြီ')" class="inline-flex items-center gap-1.5 rounded-lg border border-slate-300 hover:bg-slate-100 text-slate-700 text-xs font-semibold px-3 py-2 transition shrink-0">
+                <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+                <span>Copy</span>
+              </button>
+            </div>
+
+            <!-- Direct Messaging & Call Quick Links -->
+            <div class="mt-5 pt-5 border-t border-slate-100 grid grid-cols-2 sm:grid-cols-4 gap-2">
+              <a href="tel:09421066527" class="inline-flex items-center justify-center gap-1.5 rounded-xl bg-emerald-800 hover:bg-emerald-900 text-white text-xs font-semibold py-2.5 px-3 transition">
+                <i data-lucide="phone" class="w-3.5 h-3.5"></i>
+                <span>Phone</span>
+              </a>
+              <a href="viber://chat?number=%2B959421066527" class="inline-flex items-center justify-center gap-1.5 rounded-xl bg-purple-600 hover:bg-purple-700 text-white text-xs font-semibold py-2.5 px-3 transition">
+                <i data-lucide="message-circle" class="w-3.5 h-3.5"></i>
+                <span>Viber</span>
+              </a>
+              <a href="https://wa.me/959421066527" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 rounded-xl bg-green-600 hover:bg-green-700 text-white text-xs font-semibold py-2.5 px-3 transition">
+                <i data-lucide="message-square" class="w-3.5 h-3.5"></i>
+                <span>WhatsApp</span>
+              </a>
+              <a href="https://t.me/+959421066527" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 rounded-xl bg-sky-500 hover:bg-sky-600 text-white text-xs font-semibold py-2.5 px-3 transition">
+                <i data-lucide="send" class="w-3.5 h-3.5"></i>
+                <span>Telegram</span>
+              </a>
+            </div>
+          </div>
+
+          <p class="mt-4 text-xs text-slate-500">
+            * 09421066527 နံပါတ်ဖြင့် ဖုန်းခေါ်ဆို၍သော်လည်းကောင်း၊ Viber / WhatsApp / Telegram တို့မှသော်လည်းကောင်း တိုက်ရိုက်ဆက်သွယ်နိုင်ပါသည်။
+          </p>
+        </div>
+
+        <!-- Email Card -->
+        <div class="rounded-2xl bg-white border border-slate-200 p-6 sm:p-7 shadow-sm flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-3">
+              <div class="flex items-center gap-3.5 min-w-0">
+                <div class="h-12 w-12 rounded-xl bg-emerald-50 text-emerald-800 flex items-center justify-center shrink-0">
+                  <i data-lucide="mail" class="w-6 h-6"></i>
+                </div>
+                <div class="min-w-0">
+                  <div class="text-xs text-slate-400 font-semibold">Official Email</div>
+                  <a href="mailto:ttunminbusiness@gmail.com" class="text-base sm:text-lg font-bold text-slate-900 hover:text-emerald-700 break-all">
+                    ttunminbusiness@gmail.com
+                  </a>
+                </div>
+              </div>
+
+              <button type="button" onclick="copyText('ttunminbusiness@gmail.com', 'Email (ttunminbusiness@gmail.com) ကူးယူပြီးပါပြီ')" class="inline-flex items-center gap-1.5 rounded-lg border border-slate-300 hover:bg-slate-100 text-slate-700 text-xs font-semibold px-3 py-2 transition shrink-0">
+                <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+                <span>Copy</span>
+              </button>
+            </div>
+
+            <div class="mt-5 pt-5 border-t border-slate-100">
+              <a href="mailto:ttunminbusiness@gmail.com" class="w-full inline-flex items-center justify-center gap-2 rounded-xl bg-emerald-800 hover:bg-emerald-900 text-white text-xs sm:text-sm font-semibold py-2.5 px-4 transition">
+                <i data-lucide="send" class="w-4 h-4"></i>
+                <span>Email ပို့ရန်</span>
+              </a>
+            </div>
+          </div>
+
+          <p class="mt-4 text-xs text-slate-500">
+            * အလှူငွေလွှဲပြောင်းမှု မှတ်တမ်းနှင့် အသေးစိတ် မေးမြန်းလိုသည်များကို Email မှတစ်ဆင့်လည်း ပေးပို့နိုင်ပါသည်။
+          </p>
+        </div>
+      </div>
     </div>
   </section>
+
+  <!-- Footer -->
+  <footer class="bg-slate-950 text-slate-400 py-8 px-4 sm:px-6 lg:px-8 text-center sm:text-left text-xs sm:text-sm">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-2.5 font-semibold text-slate-200">
+        <img src="./IMG_20261209_203534.jpg" alt="Logo" class="w-8 h-8 aspect-square rounded-md bg-white p-0.5 object-cover" />
+        <span>Tun Min Donation — စေတနာဖြင့် ကူညီဖေးမရေး အဖွဲ့</span>
+      </div>
+      <div class="flex flex-col sm:flex-row items-center gap-2 sm:gap-5">
+        <span>Phone / Viber / WhatsApp / Telegram: <a href="tel:09421066527" class="text-slate-200 hover:text-amber-400">09421066527</a></span>
+        <span>Email: <a href="mailto:ttunminbusiness@gmail.com" class="text-slate-200 hover:text-amber-400">ttunminbusiness@gmail.com</a></span>
+      </div>
+    </div>
+  </footer>
 
   <script>
     lucide.createIcons();
 
+    // Mobile Menu Toggle
     const mobileMenuBtn = document.getElementById('mobile-menu-btn');
     const mobileMenu = document.getElementById('mobile-menu');
-    if (mobileMenuBtn && mobileMenu) {
-      mobileMenuBtn.addEventListener('click', () => {
-        mobileMenu.classList.toggle('hidden');
-      });
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Toast & Copy Helper
+    let toastTimeout;
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      const toastMsg = document.getElementById('toast-message');
+      toastMsg.textContent = msg;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 2500);
+    }
+
+    function copyText(text, successMsg) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => {
+          showToast(successMsg);
+        }).catch(() => {
+          fallbackCopy(text, successMsg);
+        });
+      } else {
+        fallbackCopy(text, successMsg);
+      }
+    }
+
+    function fallbackCopy(text, successMsg) {
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand('copy');
+        showToast(successMsg);
+      } catch (err) {
+        showToast('ကူးယူရန် : ' + text);
+      }
+      document.body.removeChild(textarea);
     }
   </script>
 </body>
