@@ -83,8 +83,8 @@
         <!-- Desktop Nav -->
         <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600">
           <a href="#mission" class="hover:text-emerald-700 transition">ရည်ရွယ်ချက်</a>
+          <a href="#videos" class="hover:text-emerald-700 transition">FB Video များ</a>
           <a href="#donate" class="hover:text-emerald-700 transition">လှူဒါန်းမှုကဏ္ဍများ</a>
-          <a href="#transparency" class="hover:text-emerald-700 transition">ပွင့်လင်းမြင်သာမှု</a>
           <a href="#contact" class="hover:text-emerald-700 transition">ဆက်သွယ်ရန်</a>
         </nav>
 
@@ -103,8 +103,8 @@
       <!-- Mobile Nav -->
       <div id="mobile-menu" class="hidden md:hidden pb-4 pt-2 border-t border-slate-100 space-y-1 text-sm font-medium text-slate-700">
         <a href="#mission" class="block rounded-lg px-3 py-2 hover:bg-emerald-50 hover:text-emerald-800">ရည်ရွယ်ချက်</a>
+        <a href="#videos" class="block rounded-lg px-3 py-2 hover:bg-emerald-50 hover:text-emerald-800">FB Video များ</a>
         <a href="#donate" class="block rounded-lg px-3 py-2 hover:bg-emerald-50 hover:text-emerald-800">လှူဒါန်းမှုကဏ္ဍများ</a>
-        <a href="#transparency" class="block rounded-lg px-3 py-2 hover:bg-emerald-50 hover:text-emerald-800">ပွင့်လင်းမြင်သာမှု</a>
         <a href="#contact" class="block rounded-lg px-3 py-2 hover:bg-emerald-50 hover:text-emerald-800">ဆက်သွယ်ရန်</a>
       </div>
     </div>
@@ -132,37 +132,38 @@
               <span>အလှူငွေ ထည့်ဝင်ရန်</span>
               <i data-lucide="arrow-down" class="w-4 h-4"></i>
             </a>
-            <a href="#contact" class="inline-flex items-center gap-2 rounded-xl bg-white/10 hover:bg-white/15 border border-white/20 text-white font-medium px-5 py-3.5 text-sm sm:text-base transition">
-              <i data-lucide="phone-call" class="w-4 h-4 text-amber-300"></i>
-              <span>ဆက်သွယ်မေးမြန်းရန်</span>
+            <a href="#videos" class="inline-flex items-center gap-2 rounded-xl bg-white/10 hover:bg-white/15 border border-white/20 text-white font-medium px-5 py-3.5 text-sm sm:text-base transition">
+              <i data-lucide="play-circle" class="w-4 h-4 text-amber-300"></i>
+              <span>FB Video များ ကြည့်ရန်</span>
             </a>
           </div>
         </div>
 
-        <!-- Right Sample Video Card -->
+        <!-- Right Featured Facebook Video Card (Video 1) -->
         <div class="lg:col-span-5">
           <div class="rounded-2xl bg-white/10 backdrop-blur-md border border-white/15 p-3.5 shadow-2xl">
             <div class="flex items-center justify-between mb-2.5 px-1">
               <span class="inline-flex items-center gap-1.5 text-xs font-semibold text-amber-300">
                 <i data-lucide="play-circle" class="w-4 h-4"></i>
-                <span>လှူဒါန်းမှု နမူနာ Video</span>
+                <span>လှူဒါန်းမှု Video ၁</span>
               </span>
-              <span class="text-[11px] text-emerald-200/80">Preview</span>
+              <span class="text-[11px] text-emerald-200/80">FB Reel</span>
             </div>
             <div class="relative aspect-video w-full overflow-hidden rounded-xl bg-black border border-white/10">
-              <video
-                id="sample-video"
-                class="w-full h-full object-cover"
-                controls
-                preload="metadata"
-                poster="./IMG_20261209_203534.jpg"
-              >
-                <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4" type="video/mp4" />
-                သင့် Browser တွင် Video ဖွင့်၍ မရပါ။
-              </video>
+              <iframe
+                src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fr%2F1JTE2TrF5b%2F&show_text=false&width=560"
+                class="w-full h-full border-0"
+                style="border:none;overflow:hidden"
+                scrolling="no"
+                frameborder="0"
+                allowfullscreen="true"
+                allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
+              ></iframe>
             </div>
             <p class="mt-2.5 px-1 text-xs text-emerald-100/85 leading-relaxed">
-              နမူနာ Video ဖြစ်ပါသည်။ ကိုယ်ပိုင် Video ဖိုင် (`./your-video.mp4`) ဖြင့် အလွယ်တကူ အစားထိုးနိုင်ပါသည်။
+              <a href="https://www.facebook.com/share/r/1JTE2TrF5b/" target="_blank" rel="noopener noreferrer" class="underline text-amber-300 hover:text-amber-200">
+                Facebook တွင် တိုက်ရိုက်ကြည့်ရန်
+              </a>
             </p>
           </div>
         </div>
@@ -170,8 +171,70 @@
     </div>
   </section>
 
+  <!-- Facebook Videos Section -->
+  <section id="videos" class="py-12 sm:py-16 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="bg-white rounded-2xl border border-slate-200/80 p-6 sm:p-10 shadow-sm">
+      <div class="mb-6">
+        <h2 class="text-2xl font-bold text-emerald-950">Facebook Video များ</h2>
+        <p class="mt-1 text-sm text-slate-600">
+          သင့် Facebook Video Link နှစ်ခုကို ထည့်သွင်းထားပါသည်။
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- FB Video Card 1 -->
+        <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4">
+          <div class="flex items-center justify-between mb-2.5">
+            <span class="text-sm font-bold text-emerald-950">FB Video ၁</span>
+            <span class="text-xs text-slate-500">Facebook</span>
+          </div>
+          <div class="relative aspect-video w-full overflow-hidden rounded-xl bg-black">
+            <iframe
+              src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fr%2F1JTE2TrF5b%2F&show_text=false&width=560"
+              class="w-full h-full border-0"
+              style="border:none;overflow:hidden"
+              scrolling="no"
+              frameborder="0"
+              allowfullscreen="true"
+              allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
+            ></iframe>
+          </div>
+          <p class="mt-2.5 text-xs text-slate-600">
+            <a href="https://www.facebook.com/share/r/1JTE2TrF5b/" target="_blank" rel="noopener noreferrer" class="text-emerald-700 underline hover:text-emerald-900">
+              Facebook တွင် ဖွင့်ကြည့်ရန်
+            </a>
+          </p>
+        </div>
+
+        <!-- FB Video Card 2 -->
+        <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4">
+          <div class="flex items-center justify-between mb-2.5">
+            <span class="text-sm font-bold text-emerald-950">FB Video ၂</span>
+            <span class="text-xs text-slate-500">Facebook</span>
+          </div>
+          <div class="relative aspect-video w-full overflow-hidden rounded-xl bg-black">
+            <iframe
+              src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fv%2F1F7TKNtVQr%2F&show_text=false&width=560"
+              class="w-full h-full border-0"
+              style="border:none;overflow:hidden"
+              scrolling="no"
+              frameborder="0"
+              allowfullscreen="true"
+              allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
+            ></iframe>
+          </div>
+          <p class="mt-2.5 text-xs text-slate-600">
+            <a href="https://www.facebook.com/share/v/1F7TKNtVQr/" target="_blank" rel="noopener noreferrer" class="text-emerald-700 underline hover:text-emerald-900">
+              Facebook တွင် ဖွင့်ကြည့်ရန်
+            </a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- Mission Section -->
-  <section id="mission" class="py-12 sm:py-16 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+  <section id="mission" class="py-8 sm:py-12 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="bg-white rounded-2xl border border-slate-200/80 p-6 sm:p-10 shadow-sm">
       <h2 class="text-2xl font-bold text-emerald-950">ကျွန်ုပ်တို့၏ ရည်ရွယ်ချက်</h2>
       <p class="mt-3 text-slate-600 leading-relaxed">
@@ -186,16 +249,6 @@
       <h2 class="text-2xl font-bold text-emerald-950">လှူဒါန်းမှုကဏ္ဍများ</h2>
       <p class="mt-2 text-slate-600">
         စားနပ်ရိက္ခာ၊ ဆေးဝါးနှင့် အရေးပေါ် ထောက်ပံ့ရေးကဏ္ဍများအတွက် လှူဒါန်းနိုင်ပါသည်။
-      </p>
-    </div>
-  </section>
-
-  <!-- Transparency Section -->
-  <section id="transparency" class="py-8 sm:py-12 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="bg-white rounded-2xl border border-slate-200/80 p-6 sm:p-10 shadow-sm">
-      <h2 class="text-2xl font-bold text-emerald-950">ပွင့်လင်းမြင်သာမှု</h2>
-      <p class="mt-2 text-slate-600">
-        လှူဒါန်းမှု မှတ်တမ်းများနှင့် ထောက်ပံ့ရေး အခြေအနေများကို ရှင်းလင်းစွာ စီမံဆောင်ရွက်ပါသည်။
       </p>
     </div>
   </section>
